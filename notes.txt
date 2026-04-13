@@ -1,0 +1,29 @@
+Getting started:
+
+I want to create a poker game against bots that can be run inside of cli.
+
+===================================================
+                     Goals
+===================================================
+
+A working gui inside of the cli that shows the players cards cards on board and
+the size of the pot. I also would like a section of the screen to conatin the
+history of bids from the start. max 5 held refresh each time.
+
+The bots are the real hurdle of this project. Not only do I need to understand
+how to create a decistion tree for each of these bots, I also need to create a
+gauge for difficulty. specifcally an EASY MEDIUM and HARD. Levels.
+
+I need to cache the amount of money that each players has at the end of the
+round
+
+
+
+===================================================
+                     Rules
+===================================================
+This will be a texas hold em game
+each player will start with 5 thousand dollars(starting out I am not going to
+work with chips)
+
+
