@@ -17,8 +17,6 @@ gauge for difficulty. specifcally an EASY MEDIUM and HARD. Levels.
 I need to cache the amount of money that each players has at the end of the
 round
 
-
-
 ===================================================
                      Rules
 ===================================================
@@ -26,4 +24,9 @@ This will be a texas hold em game
 each player will start with 5 thousand dollars(starting out I am not going to
 work with chips)
 
-
+===================================================
+                     Rules
+===================================================
+There are 52 cards in a deck
+There are nCr(52,2) = 1,326 possible hands on startto consider in texas holdem
+    - There are
